@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+# large or downloadable inputs (see README)
+checkpoints/*.pkl
+hf_models/
+data/raw/
+data/corpus.txt
+data/train.bin
+# previews written next to the figures
+figures/preview_*.png
+*.log

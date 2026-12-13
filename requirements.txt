@@ -1,0 +1,9 @@
+# Versions used for the paper (Python 3.13, CPU). Newer versions are likely to work.
+jax==0.12.1
+jaxlib==0.12.1
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.6.0

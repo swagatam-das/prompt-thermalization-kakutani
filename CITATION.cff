@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Prompt thermalization and a Kakutani transition in autoregressive language generation: code and results"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/swagatam-das/prompt-thermalization-kakutani"
+authors:
+  - family-names: Das
+    given-names: Swagatam
+    affiliation: "Electronics and Communication Sciences Unit, Indian Statistical Institute, Kolkata"
+keywords:
+  - statistical physics
+  - language models
+  - Transformers
+  - relative entropy
+  - phase transitions
+preferred-citation:
+  type: article
+  title: "Prompt thermalization and a Kakutani transition in autoregressive language generation"
+  authors:
+    - family-names: Das
+      given-names: Swagatam
+  year: 2026
+  notes: "Submitted to Physical Review E; arXiv identifier to be added."

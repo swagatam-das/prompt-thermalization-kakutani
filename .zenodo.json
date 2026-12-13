@@ -1,0 +1,10 @@
+{
+  "title": "Prompt thermalization and a Kakutani transition in autoregressive language generation: code and results",
+  "upload_type": "software",
+  "description": "Code, numerical results and figures for S. Das, 'Prompt thermalization and a Kakutani transition in autoregressive language generation' (submitted to Physical Review E). Includes exact computations, random-Transformer experiments, two decoders trained from scratch, and JAX evaluations of GPT-2, Pythia and Qwen2.5.",
+  "creators": [
+    {"name": "Das, Swagatam", "affiliation": "Indian Statistical Institute, Kolkata"}
+  ],
+  "license": "MIT",
+  "keywords": ["statistical physics", "language models", "Transformers", "relative entropy", "phase transitions", "Kakutani dichotomy"]
+}
